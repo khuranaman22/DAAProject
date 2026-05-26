@@ -1,0 +1,29 @@
+[
+  {
+    "id": "FAC001",
+    "password": "admin123",
+    "name": "Dr. Admin",
+    "department": "Computer Science & Engineering"
+  },
+
+  {
+    "id": "FAC002",
+    "password": "faculty456",
+    "name": "Dr. Sharma",
+    "department": "Information Technology"
+  },
+
+  {
+    "id": "FAC003",
+    "password": "maxalloc789",
+    "name": "Prof. Verma",
+    "department": "Artificial Intelligence"
+  },
+
+  {
+    "id": "FAC004",
+    "password": "data123",
+    "name": "Dr. Singh",
+    "department": "Data Science"
+  }
+]

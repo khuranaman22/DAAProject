@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MaxAlloc</title>
+
+  <link rel="stylesheet" href="front.css">
+</head>
+
+<body>
+
+<div id="toast"></div>
+
+<div class="screen active" id="roleSelect">
+
+  <div class="home-left">
+    <h1>MaxAlloc</h1>
+    <p>University Course Allocation System</p>
+  </div>
+
+  <div class="home-right">
+
+    <div class="role-card" onclick="showScreen('studentLogin')">
+      Student Login
+    </div>
+
+    <div class="role-card" onclick="showScreen('facultyLogin')">
+      Faculty Login
+    </div>
+
+  </div>
+</div>
+
+<div class="screen" id="studentLogin">
+
+  <div class="auth-card">
+
+    <h2>Student Login</h2>
+
+    <input id="student-id" placeholder="Student ID">
+
+    <input id="student-name" placeholder="Full Name">
+
+    <button onclick="goStudentPanel()">
+      Continue
+    </button>
+
+  </div>
+
+</div>
+
+<div class="screen" id="facultyLogin">
+
+  <div class="auth-card">
+
+    <h2>Faculty Login</h2>
+
+    <input id="faculty-id" placeholder="Faculty ID">
+
+    <input
+      id="faculty-pass"
+      type="password"
+      placeholder="Password"
+    >
+
+    <button onclick="goFacultyPanel()">
+      Continue
+    </button>
+
+  </div>
+
+</div>
+
+<div class="screen" id="facultyPanel">
+
+  <div class="dash-content">
+
+    <div class="top-bar">
+
+      <h2>Faculty Dashboard</h2>
+
+      <button
+        class="logout-btn"
+        onclick="logout()"
+      >
+        Logout
+      </button>
+
+    </div>
+
+    <div class="add-box">
+
+      <input
+        id="course-id"
+        placeholder="Course ID"
+      >
+
+      <input
+        id="course-name"
+        placeholder="Course Name"
+      >
+
+      <input
+        id="course-cap"
+        type="number"
+        placeholder="Seats"
+      >
+
+      <button onclick="addCourse()">
+        Add Course
+      </button>
+
+    </div>
+
+    <table id="course-table">
+
+      <thead>
+
+        <tr>
+
+          <th>ID</th>
+
+          <th>Name</th>
+
+          <th>Seats</th>
+
+          <th>Action</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="course-tbody"></tbody>
+
+    </table>
+
+  </div>
+
+</div>
+<div class="screen" id="studentPanel">
+
+  <div class="dash-content">
+
+    <div class="top-bar">
+
+      <h2>Student Preferences</h2>
+
+      <button
+        class="logout-btn"
+        onclick="logout()"
+      >
+        Logout
+      </button>
+
+    </div>
+
+    <select id="pref1"></select>
+
+    <select id="pref2"></select>
+
+    <select id="pref3"></select>
+
+    <button onclick="submitStudent()">
+      Submit Preferences
+    </button>
+
+  </div>
+
+</div>
+
+<div class="screen" id="resultPanel">
+
+  <div class="dash-content">
+
+    <h2>Allocation Result</h2>
+
+    <div id="result-body"></div>
+
+  </div>
+
+</div>
+
+<script src="front.js"></script>
+
+</body>
+</html>
